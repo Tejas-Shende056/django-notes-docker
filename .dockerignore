@@ -1,0 +1,8 @@
+mysql-data
+mysql-data/*
+*.sock
+.env
+__pycache__/
+*.pyc
+.git
+.gitignore
